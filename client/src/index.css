@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; padding: 0; }
+body { font-family: 'Nanum Gothic', sans-serif; -webkit-tap-highlight-color: transparent; }
+
+/* 스크롤바 */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 2px; }
+
+/* 다크모드 기본 */
+.dark body { background: #0f172a; color: #f1f5f9; }
+
+/* 모바일 safe area */
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
